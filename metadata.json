@@ -1,0 +1,6 @@
+{
+  "name": "LearnSphere",
+  "description": "LearnSphere online learning platform featuring course discovery, certificate verification, and student support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

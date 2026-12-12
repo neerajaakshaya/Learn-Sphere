@@ -1,0 +1,508 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us — LearnSphere</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="0f37ab17b213e598===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary-soft': '#EFF0FF',
+        'secondary-soft': '#F7EDFF',
+        'primary-tint': '#DCE1FF',
+        'secondary-tint': '#EBDDFF',
+        'rating-gold': '#D97706',
+        'success': '#059669',
+        'light-primary': '#00236F',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1E3A8A',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#712EDD',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#8B4EF7',
+        'light-on-secondary-container': '#FFFFFF',
+        'light-tertiary': '#4B1C00',
+        'light-on-tertiary': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-background': '#FFFFFF',
+        'light-on-background': '#1A1B21',
+        'light-surface': '#FFFFFF',
+        'light-surface-dim': '#DAD9E1',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F4F3FA',
+        'light-surface-container': '#EEEDF4',
+        'light-surface-container-high': '#E9E7EF',
+        'light-surface-container-highest': '#E3E1E9',
+        'light-on-surface': '#1A1B21',
+        'light-surface-variant': '#E1E1EF',
+        'light-on-surface-variant': '#444651',
+        'light-outline': '#757682',
+        'light-outline-variant': '#C5C5D3',
+        'light-inverse-surface': '#1A1B21',
+        'light-inverse-on-surface': '#F4F3FA',
+        'light-inverse-primary': '#B6C4FF',
+        'dark-primary': '#B6C4FF',
+        'dark-on-primary': '#05297A',
+        'dark-primary-container': '#1E3A8A',
+        'dark-on-primary-container': '#DCE1FF',
+        'dark-secondary': '#D3BBFF',
+        'dark-on-secondary': '#3F008D',
+        'dark-secondary-container': '#5D03CA',
+        'dark-on-secondary-container': '#EBDDFF',
+        'dark-tertiary': '#FFB691',
+        'dark-on-tertiary': '#552000',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-background': '#121318',
+        'dark-on-background': '#E3E1E9',
+        'dark-surface': '#121318',
+        'dark-surface-dim': '#121318',
+        'dark-surface-bright': '#38393F',
+        'dark-surface-container-lowest': '#0D0E13',
+        'dark-surface-container-low': '#1A1B21',
+        'dark-surface-container': '#1E1F25',
+        'dark-surface-container-high': '#292A2F',
+        'dark-surface-container-highest': '#34343A',
+        'dark-on-surface': '#E3E1E9',
+        'dark-surface-variant': '#444651',
+        'dark-on-surface-variant': '#C5C5D3',
+        'dark-outline': '#8F909D',
+        'dark-outline-variant': '#444651',
+        'dark-inverse-surface': '#E3E1E9',
+        'dark-inverse-on-surface': '#2F3036',
+        'dark-inverse-primary': '#4059AA',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+      },
+      fontFamily: {
+        'display': ['"Poppins"', 'sans-serif'],
+        'headline': ['"Poppins"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '62px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'card-lift': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-lift': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'card-lift': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Poppins:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col bg-light-surface">
+
+    <!-- Navigation Bar (Shared Shell) -->
+    <header class="sticky top-0 z-50 bg-light-surface/95 border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-gutter-xl h-20 flex items-center justify-between gap-gutter-md">
+        <a href="../homepage/LearnSphereHomepage.html" class="flex items-center gap-gutter-sm shrink-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-secondary rounded-md">
+          <span class="w-10 h-10 rounded-md bg-gradient-to-br from-light-primary to-light-secondary text-light-on-primary flex items-center justify-center shadow-sm">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">school</span>
+          </span>
+          <span data-design-text-token="title-lg" class="font-headline text-title-lg text-light-primary">LearnSphere</span>
+        </a>
+
+        <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-gutter-lg">
+          <a href="../homepage/LearnSphereHomepage.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors">Home</a>
+          <a href="../explore-courses/ExploreCourses.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors">Explore Courses</a>
+          <a href="../explore-courses/ExploreCourses.html#categories-bar" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors">Categories</a>
+          <a href="../about/AboutUs.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors">About Us</a>
+          <a href="#contact-main" data-design-text-token="label-lg" class="font-label text-label-lg text-light-primary hover:text-light-secondary transition-colors">Contact</a>
+        </nav>
+
+        <div class="hidden lg:flex items-center gap-gutter-sm shrink-0">
+          <a href="../login/Login.html" class="inline-flex items-center justify-center px-gutter-lg py-2.5 rounded-full bg-light-surface border border-light-outline-variant text-light-primary hover:bg-primary-soft transition-colors">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Login</span>
+          </a>
+          <a href="../register/Register.html" class="inline-flex items-center justify-center px-gutter-lg py-2.5 rounded-full bg-gradient-to-r from-light-primary to-light-secondary text-light-on-primary shadow-sm hover:opacity-95 transition-opacity">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Sign Up</span>
+          </a>
+        </div>
+
+        <button id="mobile-menu-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-low text-light-on-surface hover:bg-primary-soft hover:text-light-primary">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+        </button>
+      </div>
+
+      <div id="mobile-menu" class="hidden lg:hidden border-t border-light-outline-variant bg-light-surface px-gutter-md py-gutter-lg">
+        <nav aria-label="Mobile Navigation" class="flex flex-col gap-gutter-md">
+          <a href="../homepage/LearnSphereHomepage.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant py-1">Home</a>
+          <a href="../explore-courses/ExploreCourses.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant py-1">Explore Courses</a>
+          <a href="../about/AboutUs.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant py-1">About Us</a>
+          <a href="#contact-main" data-design-text-token="label-lg" class="font-label text-label-lg text-light-primary py-1">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- Page Header -->
+      <section class="bg-light-surface-container-low border-b border-light-outline-variant py-section-sm lg:py-16">
+        <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-gutter-xl flex flex-col gap-gutter-xs max-w-3xl">
+          <h1 data-design-text-token="display-lg" class="font-headline text-display-lg-mobile lg:text-display-lg text-light-on-surface">
+            Contact Us
+          </h1>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty">
+            Have a question about courses, team licensing, or student support? Send us a message and our team will respond within one business day.
+          </p>
+        </div>
+      </section>
+
+      <!-- Two-Column Contact Form & Info -->
+      <section id="contact-main" class="bg-light-surface py-section-sm lg:py-section-lg">
+        <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+          <!-- Contact Form (7 cols) -->
+          <div class="lg:col-span-7 bg-light-surface rounded-xl border border-light-outline-variant p-gutter-lg sm:p-gutter-xl shadow-sm flex flex-col gap-gutter-lg">
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">
+              Send a Message
+            </h2>
+
+            <div id="contact-success" class="hidden rounded-lg bg-primary-soft border border-primary-tint p-gutter-md items-center gap-gutter-sm" role="status">
+              <span class="material-symbols-outlined text-title-md text-light-primary shrink-0" aria-hidden="true">check_circle</span>
+              <span id="contact-success-text" data-design-text-token="label-md" class="font-label text-label-md text-light-primary">Thanks! Your message has been sent to LearnSphere Support.</span>
+            </div>
+
+            <form id="contact-form" novalidate class="flex flex-col gap-gutter-md">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                <div class="flex flex-col gap-gutter-xs">
+                  <label for="c-name" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Name</label>
+                  <input id="c-name" type="text" placeholder="Alex Rivera" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-low px-gutter-md py-2.5 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-secondary focus:ring-1 focus:ring-light-secondary">
+                  <p id="c-name-err" data-design-text-token="body-sm" class="hidden font-body text-body-sm text-light-error"></p>
+                </div>
+
+                <div class="flex flex-col gap-gutter-xs">
+                  <label for="c-email" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Email</label>
+                  <input id="c-email" type="email" placeholder="alex.rivera@learnsphere.edu" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-low px-gutter-md py-2.5 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-secondary focus:ring-1 focus:ring-light-secondary">
+                  <p id="c-email-err" data-design-text-token="body-sm" class="hidden font-body text-body-sm text-light-error"></p>
+                </div>
+              </div>
+
+              <div class="flex flex-col gap-gutter-xs">
+                <label for="c-subject" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Subject</label>
+                <input id="c-subject" type="text" placeholder="Course enrollment or certificate question" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-low px-gutter-md py-2.5 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-secondary focus:ring-1 focus:ring-light-secondary">
+                <p id="c-subject-err" data-design-text-token="body-sm" class="hidden font-body text-body-sm text-light-error"></p>
+              </div>
+
+              <div class="flex flex-col gap-gutter-xs">
+                <label for="c-message" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Message</label>
+                <textarea id="c-message" rows="5" placeholder="Tell us how we can help..." class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-low p-gutter-md font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-secondary focus:ring-1 focus:ring-light-secondary"></textarea>
+                <p id="c-msg-err" data-design-text-token="body-sm" class="hidden font-body text-body-sm text-light-error"></p>
+              </div>
+
+              <button type="submit" class="self-start px-gutter-xl py-3.5 rounded-full bg-gradient-to-r from-light-primary to-light-secondary text-light-on-primary shadow-md hover:opacity-95 hover:-translate-y-0.5 transition-transform duration-state-change">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Submit Message</span>
+              </button>
+            </form>
+          </div>
+
+          <!-- Contact Details & Social Links (5 cols) -->
+          <div class="lg:col-span-5 flex flex-col gap-gutter-lg">
+            <div class="bg-light-surface-container-low rounded-xl border border-light-outline-variant p-gutter-lg sm:p-gutter-xl flex flex-col gap-gutter-lg">
+              <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Direct Contact</h2>
+
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex items-start gap-gutter-md">
+                  <span class="w-10 h-10 rounded-md bg-primary-soft text-light-primary flex items-center justify-center shrink-0">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">mail</span>
+                  </span>
+                  <div>
+                    <p data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Email Support</p>
+                    <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">hello@learnsphere.edu</p>
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">support@learnsphere.edu</p>
+                  </div>
+                </div>
+
+                <div class="flex items-start gap-gutter-md">
+                  <span class="w-10 h-10 rounded-md bg-secondary-soft text-light-secondary flex items-center justify-center shrink-0">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
+                  </span>
+                  <div>
+                    <p data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Phone</p>
+                    <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant tabular-nums">+1 (415) 890-4320</p>
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Mon–Fri, 9:00 AM – 6:00 PM PST</p>
+                  </div>
+                </div>
+
+                <div class="flex items-start gap-gutter-md">
+                  <span class="w-10 h-10 rounded-md bg-primary-soft text-light-primary flex items-center justify-center shrink-0">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">location_on</span>
+                  </span>
+                  <div>
+                    <p data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Headquarters</p>
+                    <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">548 Market St, Suite 420</p>
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">San Francisco, CA 94104</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Social Media Links -->
+              <div class="pt-gutter-md border-t border-light-outline-variant flex flex-col gap-gutter-sm">
+                <p data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Connect With Us</p>
+                <div class="flex flex-wrap items-center gap-gutter-sm">
+                  <a href="#contact-main" class="inline-flex items-center gap-gutter-xs px-3.5 py-2 rounded-full bg-light-surface border border-light-outline-variant text-light-primary hover:bg-primary-soft transition-colors">
+                    <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"></path></svg>
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm">X / Twitter</span>
+                  </a>
+                  <a href="#contact-main" class="inline-flex items-center gap-gutter-xs px-3.5 py-2 rounded-full bg-light-surface border border-light-outline-variant text-light-primary hover:bg-primary-soft transition-colors">
+                    <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path></svg>
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm">LinkedIn</span>
+                  </a>
+                  <a href="#contact-main" class="inline-flex items-center gap-gutter-xs px-3.5 py-2 rounded-full bg-light-surface border border-light-outline-variant text-light-primary hover:bg-primary-soft transition-colors">
+                    <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"></path></svg>
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm">YouTube</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- FAQ Section -->
+      <section id="faq" class="bg-light-surface-container-low border-t border-light-outline-variant py-section-sm lg:py-section-lg">
+        <div class="max-w-4xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-gutter-xl flex flex-col gap-gutter-lg">
+          <div class="text-center flex flex-col gap-gutter-xs">
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface">
+              Frequently Asked Questions
+            </h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+              Quick answers about enrollment, certificates, and course access.
+            </p>
+          </div>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <div class="bg-light-surface rounded-lg border border-light-outline-variant overflow-hidden">
+              <button type="button" class="faq-toggle w-full px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md text-left hover:bg-primary-soft transition-colors" aria-expanded="true">
+                <span data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface">Do I get lifetime access after enrolling in a course?</span>
+                <span class="material-symbols-outlined text-title-md text-light-primary faq-icon" aria-hidden="true">expand_less</span>
+              </button>
+              <div class="faq-body px-gutter-lg pb-gutter-md">
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                  Yes. Every paid and free course includes full lifetime access to all video lessons, downloadable PDFs, code repositories, and future curriculum updates.
+                </p>
+              </div>
+            </div>
+
+            <div class="bg-light-surface rounded-lg border border-light-outline-variant overflow-hidden">
+              <button type="button" class="faq-toggle w-full px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md text-left hover:bg-primary-soft transition-colors" aria-expanded="false">
+                <span data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface">Are LearnSphere certificates recognized by employers?</span>
+                <span class="material-symbols-outlined text-title-md text-light-primary faq-icon" aria-hidden="true">expand_more</span>
+              </button>
+              <div class="faq-body hidden px-gutter-lg pb-gutter-md">
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                  Every completion certificate carries a unique verification ID that employers can validate directly on our Certificate Verification page.
+                </p>
+              </div>
+            </div>
+
+            <div class="bg-light-surface rounded-lg border border-light-outline-variant overflow-hidden">
+              <button type="button" class="faq-toggle w-full px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md text-left hover:bg-primary-soft transition-colors" aria-expanded="false">
+                <span data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface">What is your refund policy?</span>
+                <span class="material-symbols-outlined text-title-md text-light-primary faq-icon" aria-hidden="true">expand_more</span>
+              </button>
+              <div class="faq-body hidden px-gutter-lg pb-gutter-md">
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                  We offer a 30-day no-questions-asked refund on all individual course purchases if the course isn&#39;t the right fit for your goals.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer (Shared Shell) -->
+    <footer id="footer" class="bg-light-inverse-surface text-light-inverse-on-surface py-section-sm lg:py-16">
+      <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-gutter-xl flex flex-col gap-gutter-xl">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-md">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="w-9 h-9 rounded-md bg-gradient-to-br from-light-primary-container to-light-secondary text-light-on-primary flex items-center justify-center">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">school</span>
+              </span>
+              <span data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-primary">LearnSphere</span>
+            </div>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant text-pretty">
+              Empowering lifelong learners globally with practical, instructor-led courses in technology, design, and business.
+            </p>
+          </div>
+          <div class="flex flex-col gap-gutter-sm">
+            <h3 data-design-text-token="title-md" class="font-headline text-title-md text-light-on-primary">Quick Links</h3>
+            <ul class="flex flex-col gap-gutter-xs">
+              <li><a href="../homepage/LearnSphereHomepage.html" data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant hover:text-light-on-primary">Home</a></li>
+              <li><a href="../explore-courses/ExploreCourses.html" data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant hover:text-light-on-primary">Explore Courses</a></li>
+              <li><a href="../about/AboutUs.html" data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant hover:text-light-on-primary">About Us</a></li>
+              <li><a href="#contact-main" data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant hover:text-light-on-primary">Contact</a></li>
+            </ul>
+          </div>
+          <div class="flex flex-col gap-gutter-sm">
+            <h3 data-design-text-token="title-md" class="font-headline text-title-md text-light-on-primary">Support</h3>
+            <ul class="flex flex-col gap-gutter-xs">
+              <li><a href="#faq" data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant hover:text-light-on-primary">FAQ</a></li>
+              <li><a href="../certificates/Certificates.html" data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant hover:text-light-on-primary">Verify Certificate</a></li>
+              <li><a href="#footer" data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant hover:text-light-on-primary">Privacy Policy</a></li>
+            </ul>
+          </div>
+          <div class="flex flex-col gap-gutter-sm">
+            <h3 data-design-text-token="title-md" class="font-headline text-title-md text-light-on-primary">Contact Information</h3>
+            <ul class="flex flex-col gap-gutter-xs">
+              <li class="flex items-center gap-gutter-xs">
+                <span class="material-symbols-outlined text-body-md text-dark-secondary" aria-hidden="true">mail</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">hello@learnsphere.edu</span>
+              </li>
+              <li class="flex items-center gap-gutter-xs">
+                <span class="material-symbols-outlined text-body-md text-dark-secondary" aria-hidden="true">call</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant tabular-nums">+1 (415) 890-4320</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="pt-gutter-lg border-t border-dark-outline-variant flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">© 2026 LearnSphere Inc. All rights reserved.</p>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Built for curious minds everywhere.</p>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      // FAQ accordion
+      document.querySelectorAll(".faq-toggle").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var body = btn.nextElementSibling;
+          var icon = btn.querySelector(".faq-icon");
+          var expanded = btn.getAttribute("aria-expanded") === "true";
+          btn.setAttribute("aria-expanded", expanded ? "false" : "true");
+          body.classList.toggle("hidden", expanded);
+          icon.textContent = expanded ? "expand_more" : "expand_less";
+        });
+      });
+
+      // Contact form validation
+      document.getElementById("contact-form").addEventListener("submit", function (e) {
+        e.preventDefault();
+        var name = document.getElementById("c-name");
+        var email = document.getElementById("c-email");
+        var subject = document.getElementById("c-subject");
+        var msg = document.getElementById("c-message");
+        var success = document.getElementById("contact-success");
+
+        ["c-name-err", "c-email-err", "c-subject-err", "c-msg-err"].forEach(function (id) {
+          document.getElementById(id).classList.add("hidden");
+        });
+        success.classList.add("hidden");
+        success.classList.remove("flex");
+
+        var valid = true;
+        if (!name.value.trim()) {
+          var ne = document.getElementById("c-name-err");
+          ne.textContent = "Please enter your name.";
+          ne.classList.remove("hidden");
+          valid = false;
+        }
+        if (!email.value.trim() || email.value.indexOf("@") === -1) {
+          var ee = document.getElementById("c-email-err");
+          ee.textContent = "Please enter a valid email address.";
+          ee.classList.remove("hidden");
+          valid = false;
+        }
+        if (!subject.value.trim()) {
+          var se = document.getElementById("c-subject-err");
+          se.textContent = "Please enter a subject.";
+          se.classList.remove("hidden");
+          valid = false;
+        }
+        if (!msg.value.trim()) {
+          var me = document.getElementById("c-msg-err");
+          me.textContent = "Please enter your message.";
+          me.classList.remove("hidden");
+          valid = false;
+        }
+
+        if (!valid) return;
+        success.classList.remove("hidden");
+        success.classList.add("flex");
+        this.reset();
+      });
+
+      // Mobile menu
+      var toggle = document.getElementById("mobile-menu-toggle");
+      var menu = document.getElementById("mobile-menu");
+      if (toggle && menu) {
+        toggle.addEventListener("click", function () {
+          var isHidden = menu.classList.contains("hidden");
+          menu.classList.toggle("hidden", !isHidden);
+          toggle.setAttribute("aria-expanded", isHidden ? "true" : "false");
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
